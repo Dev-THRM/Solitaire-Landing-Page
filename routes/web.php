@@ -11,7 +11,7 @@ use App\Models\JobListing;
 use Illuminate\Support\Facades\Route;
 
 Route::get('/', function () {
-    
+    $blogs = Blog::latest()->take(3)->get();
     $jobs = JobListing::latest()->take(3)->get();
 
     return view('welcome', compact('blogs', 'jobs'));

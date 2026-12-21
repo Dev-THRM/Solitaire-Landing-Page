@@ -25,7 +25,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
     
     <!-- Styles -->
-    <link rel="stylesheet" href="{{ asset('style.css') }}">
+    <link rel="stylesheet" href="{{ asset('style.css') }}?v={{ filemtime(public_path('style.css')) }}">
 </head>
 <body>
     
@@ -37,7 +37,7 @@
             </div>
             <ul class="nav-links">
                 <li><a href="/">Home</a></li>
-                <li><a href="#about">About</a></li>
+                <li><a href="/about">About</a></li>
                 <li class="dropdown">
                     <a href="/services">Services ▾</a>
                     <ul class="dropdown-menu">

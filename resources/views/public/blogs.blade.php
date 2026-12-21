@@ -35,7 +35,7 @@
             </div>
             <ul class="nav-links">
                 <li><a href="/">Home</a></li>
-                <li><a href="/#about">About</a></li>
+                <li><a href="/about">About</a></li>
                 <li class="dropdown">
                     <a href="/services">Services ▾</a>
                     <ul class="dropdown-menu">
@@ -60,7 +60,7 @@
     </nav>
 
     <!-- Blogs Section -->
-    <section class="blogs dark-section" style="padding-top: 280px; min-height: 80vh;">
+    <section class="blogs dark-section blog-listing-section" style="min-height: 80vh;">
         <div class="container">
             <div class="section-header text-center reveal-up">
                 <h4 class="section-subtitle">Insights & Articles</h4>

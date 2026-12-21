@@ -35,7 +35,7 @@
             </div>
             <ul class="nav-links">
                 <li><a href="/">Home</a></li>
-                <li><a href="/#about">About</a></li>
+                <li><a href="/about">About</a></li>
                 <li class="dropdown">
                     <a href="/services" class="active" style="color: var(--clr-accent-blue);">Services ▾</a>
                     <ul class="dropdown-menu">
