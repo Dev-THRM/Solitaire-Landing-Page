@@ -207,6 +207,37 @@ ul {
     color: var(--clr-accent-blue);
 }
 
+@media (min-width: 769px) {
+    .nav-links > li > a:not(.btn-primary) {
+        position: relative;
+    }
+
+    .nav-links > li > a:not(.btn-primary)::after {
+        content: "";
+        position: absolute;
+        left: 0;
+        bottom: -6px;
+        width: 100%;
+        height: 2px;
+        background: var(--clr-accent-blue);
+        transform: scaleX(0);
+        transform-origin: left;
+        transition: transform 0.25s ease;
+    }
+
+    .nav-links > li > a:not(.btn-primary):hover::after {
+        transform: scaleX(1);
+    }
+
+    .nav-links > li > a.active:not(.btn-primary) {
+        color: var(--clr-accent-blue);
+    }
+
+    .nav-links > li > a.active:not(.btn-primary)::after {
+        transform: scaleX(1);
+    }
+}
+
 .nav-links li a.btn-primary {
     color: var(--clr-bg-primary);
 }

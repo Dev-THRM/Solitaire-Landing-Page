@@ -6,6 +6,24 @@ const yearSpan = document.getElementById('year');
 const heroSection = document.querySelector('.hero');
 const blogContainer = document.getElementById('blog-container');
 
+const currentPath = window.location.pathname.replace(/\/+$/, '') || '/';
+const activePath = currentPath.startsWith('/blog/')
+    ? '/blogs'
+    : currentPath.startsWith('/services/')
+        ? '/services'
+        : currentPath;
+
+document.querySelectorAll('.nav-links > li > a').forEach(link => {
+    const linkUrl = new URL(link.href, window.location.origin);
+    const linkPath = linkUrl.pathname.replace(/\/+$/, '') || '/';
+    const matchesCurrentRoute = linkPath === activePath;
+    const matchesCurrentSection = linkUrl.hash && linkUrl.hash === window.location.hash;
+
+    if (matchesCurrentRoute && (window.location.hash ? matchesCurrentSection : !linkUrl.hash)) {
+        link.classList.add('active');
+    }
+});
+
 // --- Set Current Year ---
 yearSpan.textContent = new Date().getFullYear();
 
