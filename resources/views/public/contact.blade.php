@@ -306,5 +306,6 @@
         </div>
     </footer>
     <script src="{{ asset('script.js') }}"></script>
+    @vite('resources/js/app.js')
 </body>
 </html>

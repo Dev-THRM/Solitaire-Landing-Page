@@ -510,6 +510,7 @@
 
     <!-- Scripts -->
     <script src="{{ asset('script.js') }}"></script>
+    @vite('resources/js/app.js')
     <script>
         document.addEventListener('DOMContentLoaded', function() {
             const vid1 = document.getElementById('hero-vid-1');
