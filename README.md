@@ -21,9 +21,7 @@ Laravel is a web application framework with expressive, elegant syntax. We belie
 
 Laravel is accessible, powerful, and provides tools required for large, robust applications.
 
-## Christmas Theme
 
-The public pages include animated snowfall and a Santa cap on the active navbar link. See [CHRISTMAS_THEME.md](CHRISTMAS_THEME.md) for the changes and the files they use.
 
 ## Learning Laravel
 

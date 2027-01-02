@@ -219,25 +219,6 @@ ul {
     color: var(--clr-text-muted);
 }
 
-/* santa cap  */
-
-.nav-links > li {
-    position: relative;
-}
-
-.nav-links > li.active::before {
-    content: "";
-    position: absolute;
-    top: -30px;
-    right: 8px;
-    z-index: 3;
-    width: 50px;
-    height: 50px;
-    background: url("/images/santa-cap.png") center / contain no-repeat;
-    pointer-events: none;
-    transform: rotate(18deg);
-}
-
 @media (max-width: 1024px) {
     .nav-links > li.active::before {
         display: none;
@@ -294,22 +275,6 @@ ul {
     background-color: var(--clr-white);
     margin: 5px 0;
     transition: 0.3s;
-}
-
-/* Keep snowfall above page content without blocking links or controls. */
-.snowfall-overlay {
-    position: fixed;
-    inset: 0;
-    z-index: 999;
-    overflow: hidden;
-    pointer-events: none;
-}
-
-.snowfall-canvas {
-    display: block;
-    width: 100%;
-    height: 100%;
-    pointer-events: none;
 }
 
 /* ==========================================================================
